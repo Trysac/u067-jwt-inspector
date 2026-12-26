@@ -52,9 +52,16 @@ console.log(result.checks); // [{ name: "format", ok: true, message: "..." }, { 
 
 ## CLI
 
+Run it from a clone of this repository:
+
 ```sh
-jwt-inspector inspect <token|->
-jwt-inspector verify <token|-> --key <file> --alg RS256[,ES256] [--iss X] [--aud Y] [--leeway S]
+npm ci && npm run build
+node dist/bin.js inspect <token>
+```
+
+```sh
+node dist/bin.js inspect <token|->
+node dist/bin.js verify <token|-> --key <file> --alg RS256[,ES256] [--iss X] [--aud Y] [--leeway S]
 ```
 
 A token of `-` is read from standard input. Exit codes: `0` valid, `1` invalid, `2` format or usage error.

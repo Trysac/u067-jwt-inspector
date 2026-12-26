@@ -21,6 +21,9 @@
       "import": "./dist/index.js"
     }
   },
+  "bin": {
+    "jwt-inspector": "dist/bin.js"
+  },
   "files": [
     "dist"
   ],
